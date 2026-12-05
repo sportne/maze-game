@@ -8,7 +8,7 @@ Do not edit the processed PNGs directly. Regenerate them from the project root w
 ```
 
 Gradle installs the pinned pngquant 3.0.3 and Oxipng 8.0.0 binaries using the SHA-256 digests in `tools/sprite-tools.json`;
-ImageMagick must be available locally. The script also accepts `PNGQUANT` and `OXIPNG` overrides
+CI uses Ubuntu 24.04 with ImageMagick 6.9.12 for byte-for-byte reproduction. The script also accepts `PNGQUANT` and `OXIPNG` overrides
 when run directly. It discovers the real transparent gutters in each new source rather than
 assuming that the source artwork is evenly divided. It then removes the border-connected near-black
 background while retaining enclosed black details such as eyes and outlines. Existing transparency
