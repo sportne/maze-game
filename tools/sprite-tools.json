@@ -1,0 +1,32 @@
+{
+  "linux-x64": {
+    "pngquant": {
+      "url": "https://raw.githubusercontent.com/imagemin/pngquant-bin/5a823f9f6fa30af532ce47e3881b41103995ea44/vendor/linux/x64/pngquant",
+      "sha256": "083fb25467068f5840865f961baede2fe563d48f28a750ff1ee4eac1ff5f5756"
+    },
+    "oxipng": {
+      "url": "https://raw.githubusercontent.com/vheemstra/oxipng-bin/410cacf09833d96ad7c0878b338594bae44b91a6/vendor/linux/oxipng",
+      "sha256": "83af4b0f0095ac8bd585d1f14e6e8a0a8fcfcd3f018b7f6b693e74e036f387d1"
+    }
+  },
+  "darwin-x64": {
+    "pngquant": {
+      "url": "https://raw.githubusercontent.com/imagemin/pngquant-bin/5a823f9f6fa30af532ce47e3881b41103995ea44/vendor/macos/pngquant",
+      "sha256": "00d3e980ab3c3c39a9df1069b406f4e5013b97394988f66d8356d4d7d05f011c"
+    },
+    "oxipng": {
+      "url": "https://raw.githubusercontent.com/vheemstra/oxipng-bin/410cacf09833d96ad7c0878b338594bae44b91a6/vendor/macos/oxipng",
+      "sha256": "2a1ef2d7049637536830712b923d4e0484c2058062fed8a02e952f88c0b477e5"
+    }
+  },
+  "win32-x64": {
+    "pngquant": {
+      "url": "https://raw.githubusercontent.com/imagemin/pngquant-bin/5a823f9f6fa30af532ce47e3881b41103995ea44/vendor/win/pngquant.exe",
+      "sha256": "7aadad6a50aa5c40cfcb20f9478c92f6030360a3424bc262ce383dc1e97fb86a"
+    },
+    "oxipng": {
+      "url": "https://raw.githubusercontent.com/vheemstra/oxipng-bin/410cacf09833d96ad7c0878b338594bae44b91a6/vendor/win/oxipng.exe",
+      "sha256": "dc010dea1970a18a5f9e629c1647c86c913f53f491fb01697a32afbced2076db"
+    }
+  }
+}

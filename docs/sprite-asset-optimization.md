@@ -25,7 +25,7 @@ Date: 2026-08-13
 Benchmark tools and variants were kept under ignored `build/` directories and were not added as
 project dependencies.
 
-The reproducible project task uses the npm-lockfile versions pngquant 3.0.3 and Oxipng 8.0.0.
+The reproducible project task uses checksum-pinned pngquant 3.0.3 and Oxipng 8.0.0.
 Oxipng 10.2.0 was retained as a benchmark rather than added as an untracked downloaded binary. The
 current checked-in five-sheet output from `./gradlew processSpriteSheets` is 236,011 bytes. Only the
 three sheets used by released gameplay are packaged, totaling 87,393 bytes.

@@ -10,7 +10,7 @@ permissions:
 jobs:
   build:
     name: Quality gate, browser artifacts, and native image
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
 
     steps:
       - name: Check out repository
